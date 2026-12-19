@@ -1,3 +1,7 @@
+# 1.1.6
+
+* Updated to Hytale 0.8.3.
+
 # 1.1.5
 
 * Fixed gather type
